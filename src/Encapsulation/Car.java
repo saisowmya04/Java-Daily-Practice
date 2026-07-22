@@ -1,4 +1,4 @@
-//car rental system(car owner to customer) using customer
+//car rental system(car owner to customer) using customer by using scanner class 
 package Encapsulation;
 
 public class Car {
