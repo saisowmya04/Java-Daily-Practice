@@ -24,7 +24,7 @@ public class Tester extends Employee {
 		
 		super.displayDetails();
 		
-		System.out.println("Testing Tool         : "+testingtool);
-		System.out.println("Automation Type      : "+automationtype);
+		System.out.println("Testing Tool            : "+testingtool);
+		System.out.println("Automation Type         : "+automationtype);
 	}
 }
