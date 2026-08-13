@@ -1,3 +1,4 @@
+//finding vowel in a string
 package Strings;
 
 public class Vowel {

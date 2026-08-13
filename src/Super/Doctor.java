@@ -16,6 +16,7 @@ public class Doctor {
 		this.doctorid=doctorid;
 		this.doctorname=doctorname;
 		this.specialization=specialization;
+		
 	}
 	
 	//getters to access private variables

@@ -1,3 +1,4 @@
+//palindrome or not
 package Strings;
 
 public class Palindrome {
@@ -23,8 +24,8 @@ public class Palindrome {
 		Palindrome p=new Palindrome();
 		//p.palindrome("Dad");
 		//p.palindrome("Mom");
-		p.palindrome("Madam");
-		//p.palindrome("Brother");
+		//p.palindrome("Madam");
+		p.palindrome("Brother");
 		
 	}
 
