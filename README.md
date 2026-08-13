@@ -1,8 +1,8 @@
 # ☕ Java Daily Practice
 
-Welcome to my Java Daily Practice repository!
+Welcome to my **Java Daily Practice** repository! 🚀
 
-This repository contains my daily Java programming practice, covering Core Java concepts, object-oriented programming, and problem-solving exercises.
+This repository contains the Java programs and coding exercises I practice regularly while learning and improving my **Core Java** and problem-solving skills.
 
 ## 📚 Topics Covered
 
@@ -11,47 +11,81 @@ This repository contains my daily Java programming practice, covering Core Java 
 - Conditional Statements
 - Loops
 - Arrays
+- Strings
 - Methods
 - Constructors
-- Object-Oriented Programming (OOP)
+- Encapsulation
 - Inheritance
 - Polymorphism
 - Abstraction
-- Java 8 Features
+- Interfaces
+- Packages
+- Exception Handling
+- Multithreading
+- Wrapper Classes
+- Collections
+- StringBuffer and StringBuilder
+- Type Casting
+- `this` and `super` Keywords
+- `final` Keyword
+- `instanceof`
 - Pattern Programs
 - Number Programs
-- Interview Coding Questions
+- Problem-Solving Programs
 
-## 🛠️ Technologies Used
+## 📂 Project Structure
 
-- Java
-- Eclipse IDE
-- Git
-- GitHub
-
-## 📁 Repository Structure
-
-```
+```text
 Java-Daily-Practice/
-│── Arrays/
-│── Strings/
-│── Loops/
-│── OOP/
-│── Patterns/
-│── NumberPrograms/
-└── README.md
+│
+├── src/
+│   ├── Arrays/
+│   ├── Constructors/
+│   ├── Encapsulation/
+│   ├── Exceptions/
+│   ├── MultiThreading/
+│   ├── Strings/
+│   └── Super/
+│
+├── README.md
+└── .gitignore
 ```
+
+## 💻 Tools & Technologies
+
+- **Java**
+- **Eclipse IDE**
+- **Git**
+- **GitHub**
 
 ## 🎯 Goals
 
-- Practice Java programming every day.
-- Improve problem-solving skills.
-- Strengthen Core Java concepts.
-- Prepare for coding interviews.
-- Build a consistent learning habit.
+- Build strong Core Java fundamentals
+- Improve logical and problem-solving skills
+- Practice Java programming consistently
+- Prepare for technical interviews
+- Develop clean and structured coding habits
+- Track my daily coding progress
 
-## 👩‍💻 Author
+## 📈 Learning Journey
+
+I am maintaining this repository as part of my continuous Java learning journey. Each program represents my practice and progress in understanding Java concepts and solving programming problems.
+
+## 👩‍💻 About Me
 
 **Mangamuri Sai Sowmya**
 
-Happy Coding! 🚀
+Java Full Stack Trainee | Java Learner | Aspiring Java Developer
+
+Currently strengthening my skills in **Java, SQL, HTML, CSS, JavaScript, and backend development**.
+
+## 🔗 Connect With Me
+
+- GitHub: [Sai Sowmya](https://github.com/saisowmya04)
+- LinkedIn: [Sai Sowmya](https://www.linkedin.com/)
+
+---
+
+⭐ If you find this repository useful, feel free to explore the programs and follow my learning journey!
+
+**Happy Coding! ☕💻**
