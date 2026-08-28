@@ -31,6 +31,26 @@ public class CountCharacter {
 		}
 		System.out.println(hmap);
 		
+		//print duplicate keys
+		System.out.println();
+		System.out.println("Duplicate keys");
+		for(Character key:hmap.keySet()) {
+			if(hmap.get(key)>1) {
+				
+				System.out.println(key+" : "+hmap.get(key));
+				
+			}
+		}
+		
+		//to print non duplicate keys
+		System.out.println();
+		System.out.println("Non duplicate keys");
+		for(Character key:hmap.keySet()) {
+			if(hmap.get(key)==1) {
+				
+				System.out.println(key+" : "+hmap.get(key));
+			}
+		}
 	}
 
 }

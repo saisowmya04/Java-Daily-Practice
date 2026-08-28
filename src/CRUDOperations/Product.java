@@ -1,17 +1,29 @@
 package CRUDOperations;
 
 public class Product {
-	int productid;
-	String productname;
-	double price;
+
+	int ProductID;
+	String ProductName;
+	double ProductPrice;
 	
-	public Product(int productid, String productname, double price) {
-		this.productid=productid;
-		this.productname=productname;
-		this.price=price;
+	
+	
+	//CONSTRUCTOR
+	public Product(int productID, String productName, double productPrice) {
+		super();
+		ProductID = productID;
+		ProductName = productName;
+		ProductPrice = productPrice;
 	}
-	
+
+
+
+	@Override
 	public String toString() {
-		return "[ProductId: "+productid+" Product Nmae: "+productname+" price: "+price+"]";
+		return "\nProducts: \nProductID: " + ProductID + "\nProductName: " + ProductName + "\nProductPrice: " + ProductPrice
+				+ "]";
 	}
+	
+	
+
 }
